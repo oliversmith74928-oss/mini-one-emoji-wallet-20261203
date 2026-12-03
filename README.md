@@ -1,8 +1,8 @@
 # One Emoji for Your Wallet Today
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-[![make.fun entry](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/entry.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/oliversmith74928-oss/mini-one-emoji-wallet-20261203/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/oliversmith74928-oss/mini-one-emoji-wallet-20261203/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 
 Entry for the make.fun bounty
 [One Emoji for Your Wallet Today](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
